@@ -32,3 +32,17 @@ Microsoft Solution
 
 Expected ROI
 ```
+
+**Future Enhancements for Consideration**
+
+Version 2
+
+Multi-industry support
+
+Version 3
+
+Generate PowerPoint narrative
+
+Version 4
+
+Generate executive briefing deck
